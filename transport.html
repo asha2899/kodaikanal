@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TRANSPORT</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar navbar-expand-lg bg-white">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-success" href="#"><img src="images/logo.png" alt="logo" width="100px"
+                    height="100px"></a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item active"><a class="nav-link" href="index1.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+                    <li class="nav-item"><a class="nav-link" href="accomodation.html">Accommodation</a></li>
+                    <li class="nav-item" style="background-color: #18a13a; color: white; border-radius: 25px;"><a
+                            class="nav-link" href="transport.html" style="color: white;">Transport</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact .html">Contact Us</a></li>
+                </ul>
+
+                <!-- Right Icons -->
+                <div class="d-flex align-items-center ms-lg-3">
+
+                    <div class="icon-circle">
+                        <a href="notifications.html" style="color: white;"><i class="fas fa-bell"></i></a>
+                    </div>
+
+                    <div class="icon-circle">
+                        <i class="fas fa-headset"></i>
+                    </div>
+
+                    <!-- User -->
+                    <div class="dropdown user-box ms-2">
+                        <a class="d-flex align-items-center text-decoration-none dropdown-toggle" href="#"
+                            data-bs-toggle="dropdown">
+                            <box-icon name='chevron-down'></box-icon>
+                            <img src="images/mike.png">
+                            <span style="color: black;">Mike.R</span>
+                            <i class='bx bxs-circle' style="color: #18a13a; margin: 0 5px; "></i>
+                        </a>
+                        <ul class="dropdown-menu profile-dropdown dropdown-menu-end p-0">
+                            <li class="profile-header text-center">
+                                My Profile
+                            </li>
+
+                            <li><a class="dropdown-item" href="account settings.html">Account settings</a></li>
+                            <li><a class="dropdown-item" href="booking settings.html">Booking Details</a></li>
+                            <li><a class="dropdown-item" href="notifications.html">Notifications</a></li>
+                            <li><a class="dropdown-item" href="contact .html">Help</a></li>
+
+                            <li class="px-3 py-2">
+                                <a href="index.html"><button class="btn w-100"
+                                        style="background-color: #18a13a; color: #fff;">Logout</button></a>
+                            </li>
+                        </ul>
+                        <div style="top: 100px;">
+                            <p>mike@gmail.com</p>
+                        </div>
+                    </div>
+
+
+
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- SEARCH -->
+    <div class="container my-2 text-center" style="background-color: white;">
+        <div class="input-group search-bar mx-auto">
+            <input type="text" class="form-control" placeholder="Search">
+        </div>
+    </div>
+
+    <!--  TRANSPORT  -->
+    <div class="tprogress-wrapper">
+        <div class="tprogress">
+
+            <div class="tstep tcompleted">
+                <div class="tcircle"><span style="color: #18a13a;">✓</span></div>
+                <div class="tlabel">Transport Type</div>
+            </div>
+
+            <div class="tstep">
+                <div class="tcircle">2</div>
+                <div class="tlabel">Route</div>
+            </div>
+
+            <div class="tstep">
+                <div class="tcircle">3</div>
+                <div class="tlabel">Date & Time</div>
+            </div>
+
+            <div class="tstep">
+                <div class="tcircle">4</div>
+                <div class="tlabel">Passenger Info</div>
+            </div>
+
+            <div class="tstep">
+                <div class="tcircle">5</div>
+                <div class="tlabel">Confirmation</div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="container">
+
+        <div class="title">Select Transport Type</div>
+
+        <div class="options">
+            <div class="option" onclick="selectOption(this)">
+                <div class="icon"><i class='bx bx-train'></i></div>
+                Train
+            </div>
+            <div class="option active" onclick="selectOption(this)">
+                <div class="icon" style="background-color: rgb(231, 120, 15); color: white;"><i class='bx bx-bus'></i>
+                </div>
+                Bus
+            </div>
+        </div>
+
+        <div class="tactions">
+            <button class="tbtn tback">`<a href="index1.html" style="text-decoration: none; color: white;"></a> Back</button>
+            <button class="tbtn tcontinue"><a href="transport1.html" style="text-decoration: none; color: white;">Continue</a> </button>
+        </div>
+
+    </div>
+
+    <script>
+        function selectOption(el) {
+            document.querySelectorAll('.option').forEach(o => o.classList.remove('active'))
+            el.classList.add('active')
+        }
+    </script>
+
+    <!-- FOOTER  -->
+    <footer class="footer">
+        <div class="container" style="margin-bottom: 0px;">
+            <div class="row gy-4">
+
+                <div class="col-lg-2 col-md-6 footer-logo text-center text-md-start">
+                    <img src="images/logo.png" alt="Logo" class="rounded-circle">
+                </div>
+
+                <div class="col-lg-2 col-md-6">
+                    <h6>About Us</h6>
+                    <a href="#">Who We Are</a>
+                    <a href="#">Our Mission</a>
+                    <a href="#">How It Works</a>
+                    <a href="#">Success</a>
+                    <a href="#">Vacations</a>
+                </div>
+
+                <div class="col-lg-2 col-md-6">
+                    <h6>Quick Links</h6>
+                    <a href="#">Browse</a>
+                    <a href="#">Packages</a>
+                    <a href="#">Transport</a>
+                    <a href="#">Accommodation</a>
+                    <a href="#">Help</a>
+                </div>
+
+                <div class="col-lg-2 col-md-6">
+                    <h6>Explore</h6>
+                    <a href="#">Kodaikanal</a>
+                    <a href="#">Caves</a>
+                    <a href="#">Boatings</a>
+                    <a href="#">Family</a>
+                    <a href="#">Cottages</a>
+                </div>
+
+                <div class="col-lg-4 col-md-12">
+                    <h6>Contact & Social</h6>
+                    <p class="mb-1">123 saik Street, Kodaikanal, TN</p>
+                    <p class="mb-1">+91-7867980-688</p>
+                    <p>kodai@kodaicottages.com</p>
+
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                © 2025 Kodaikanal vacation. All rights reserved.<br>
+                <div class="d-flex text-center align-items-center justify-content-center">
+                    <a href="#" style="margin-right: 5px;">Terms & Conditions </a> | <a href="#"
+                        style="margin-left: 5px;"> Privacy Policy</a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
